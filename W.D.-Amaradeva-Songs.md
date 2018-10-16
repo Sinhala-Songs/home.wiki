@@ -1,1 +1,1 @@
-01. Wasi Wasina Ahasa Api - වැසි වසිනා අහස අපි 
+01. [Wasi Wasina Ahasa Api](https://github.com/Sinhala-Songs/Sinhala-Songs/wiki/Wasi-Wasina-Ahasa-Api---Pandit-W.D.-Amaradeva) - වැසි වසිනා අහස අපි 
